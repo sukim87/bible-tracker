@@ -1,17 +1,17 @@
-# 성경 통독 기록 (GitHub Pages)
+# 말씀의 여정 · 성경 통독 챌린지 PWA
 
-HTML 한 파일로 작동하는 66권 1,189장 성경 통독 기록 및 90일 체크리스트입니다.
+## GitHub Pages 업로드
+다음 6개 파일을 `sukim87/bible-tracker` 저장소의 **최상위(root)**에 올리세요.
+- `index.html` (기존 파일 교체)
+- `manifest.webmanifest`
+- `sw.js`
+- `icon-192.png`
+- `icon-512.png`
+- `README.md` (선택)
 
-## 배포
-1. GitHub에서 새 **Public** 저장소를 만듭니다 (예: `bible-tracker`).
-2. `index.html`과 `README.md`를 저장소 최상위에 업로드하고 Commit합니다.
-3. **Settings → Pages → Build and deployment**에서 **Deploy from a branch**, **main**, **/(root)**를 선택해 Save합니다.
-4. Pages 화면에 표시되는 사이트 주소를 공유합니다.
+GitHub Pages의 기존 주소 `https://sukim87.github.io/bible-tracker/`는 유지됩니다. 배포 후 Chrome에서 메뉴 → 홈 화면에 추가/앱 설치를 선택하세요.
 
-## 기록 보관
-- 기록은 각 사용자의 브라우저 `localStorage`에 저장됩니다. 서버/다른 기기와 자동 동기화되지 않습니다.
-- 브라우저 데이터 삭제 또는 주소 변경에 대비하여 **백업**으로 JSON 파일을 내려받으세요.
-- 기존 프로그램과 동일한 저장 키 `bible_tracker_v1`을 사용합니다. 동일한 사이트 주소에서 실행하면 기존 기록을 읽을 수 있습니다.
+## 기록 및 제한
+기존 `bible_tracker_v1` 브라우저 저장 기록은 유지됩니다. 휴대폰 변경 시 페이지 맨 아래 JSON 백업/복원 기능을 이용하세요. 설치만으로 기록이 다른 기기에 동기화되지는 않습니다. 앱의 통독표는 캐시 후 오프라인에서 열릴 수 있지만, 외부 대한성서공회 성경 듣기는 인터넷 연결이 필요합니다.
 
-## 대한성서공회
-선택한 책/장에 맞춰 대한성서공회 구형 성경읽기 페이지를 새 창으로 엽니다. 오디오 자동재생이 아닌 **본문 보기** 기능입니다. 사이트의 링크 형식이나 책 코드가 바뀌면 일부 링크가 작동하지 않을 수 있습니다.
+앱 아이콘은 Microsoft Copilot으로 생성되었습니다. Visual in this file was generated with Microsoft Copilot.

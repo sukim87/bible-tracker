@@ -1,0 +1,26 @@
+{
+  "id": "/bible-tracker/",
+  "name": "말씀의 여정 · 성경 통독 챌린지",
+  "short_name": "성경 통독",
+  "description": "대한성서공회 말씀 듣기와 90일 통독, 훈장 미션",
+  "lang": "ko",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f8faf9",
+  "theme_color": "#185b44",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
